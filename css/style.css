@@ -3,6 +3,10 @@
   padding: 0;
   box-sizing: border-box;
 }
+body {
+  font-family: "Roboto", sans-serif;
+}
+/* Base styles */
 a {
   text-decoration: none;
 }
@@ -11,4 +15,136 @@ li {
 }
 img {
   max-width: 100%;
+}
+
+/* Header */
+.header {
+  background-color: #1f2937;
+  padding: 20px 100px 150px;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 100px;
+}
+.nav h1 {
+  font-size: 24px;
+  color: #f9faf8;
+}
+.nav-links ul {
+  display: flex;
+  gap: 16px;
+}
+.nav-links ul a {
+  color: #e5e7eb;
+  font-size: 18px;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.hero-text {
+  flex: 1;
+  line-height: 1.2;
+}
+.hero .hero-text h2 {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+.hero .hero-text p {
+  font-size: 18px;
+  color: #e5e7eb;
+  margin-bottom: 20px;
+}
+.hero .hero-text button {
+  background-color: #2883f6;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  color: #f9faf8;
+}
+.hero .img {
+  max-width: 800px;
+  flex: 1;
+}
+
+/* Section one */
+.section-one {
+  padding: 50px 100px 150px;
+}
+.section-one h2 {
+  text-align: center;
+  font-size: 36px;
+  color: #1f2937;
+  margin-bottom: 80px;
+}
+.image-and-text {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+.card {
+  width: 150px;
+  text-align: center;
+}
+.card-img {
+  width: 150px;
+  height: 150px;
+  border: 3px solid #2883f6;
+  border-radius: 5px;
+  margin: 0 auto;
+  margin-bottom: 10px;
+}
+
+/* Section two */
+.section-two {
+  background-color: #e5e7eb;
+  padding: 150px 200px;
+}
+.section-two .quote {
+  font-size: 36px;
+  font-weight: 300;
+  font-style: italic;
+}
+.section-two .author {
+  text-align: right;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+/* Section three */
+.call-to-action {
+  padding: 100px 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cat {
+  display: flex;
+  width: 80%;
+  background-color: #2883f6;
+  padding: 50px 100px;
+  justify-content: space-between;
+  border-radius: 10px;
+  color: white;
+}
+.cat p {
+  color: #e5e7eb;
+  margin-top: 10px;
+}
+.cat button {
+  border: 1px solid white;
+  background-color: transparent;
+  padding: 8px 25px;
+  border-radius: 10px;
+  color: white;
+}
+.footer {
+  background-color: #1f2937;
+  text-align: center;
+  padding: 30px 25px;
+  color: white;
 }
